@@ -1,0 +1,17 @@
+# Salesforce DX
+.sfdx/
+.localdevserver/
+
+# Node
+node_modules/
+package-lock.json
+
+# Jest
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/settings.json

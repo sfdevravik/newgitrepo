@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sfdx": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "@salesforce/mcp-server-cli@latest"
+      ],
+      "env": {}
+    }
+  }
+}

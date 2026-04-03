@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(sf --version)",
+      "Bash(sfdx --version)",
+      "Bash(where sf:*)",
+      "Bash(where sfdx:*)",
+      "Bash(cmd /c \"sf --version 2>&1 & sfdx --version 2>&1 & where sf 2>&1 & where sfdx 2>&1\")",
+      "Bash(powershell -Command \"Get-Command sf -ErrorAction SilentlyContinue; Get-Command sfdx -ErrorAction SilentlyContinue; sf --version; sfdx --version\")",
+      "Bash(powershell -Command \"sf --version\")",
+      "Bash(echo \"exit: $?\")",
+      "Bash(sf project:*)",
+      "Bash(echo \"EXIT_CODE: $?\")"
+    ]
+  }
+}

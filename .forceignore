@@ -1,0 +1,13 @@
+# List files or directories below to ignore during a deploy/retrieve
+
+# Salesforce DX local dev server
+.localdevserver
+
+# Jest coverage
+coverage
+
+# Node
+node_modules
+
+# VS Code
+.vscode
