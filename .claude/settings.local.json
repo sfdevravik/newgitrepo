@@ -13,5 +13,9 @@
       "Bash(sf project:*)",
       "Bash(echo \"EXIT_CODE: $?\")"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "sfdx"
+  ],
+  "enableAllProjectMcpServers": true
 }
