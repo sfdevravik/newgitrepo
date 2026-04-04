@@ -1,0 +1,12 @@
+name: Deploy to Salesforce
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: npm install sfdx-cli --global
+      - run: sfdx auth:jwt:grant --client-id=${{ secrets.SALESFORCE_CONSUMER_KEY }} --jwt-key-file=jwt_key.key --username=${{ secrets.SALESFORCE_USERNAME }}
+      - run: sfdx force:source:deploy --source-dir=force-app --target-org=${{ secrets.SALESFORCE_USERNAME }}
