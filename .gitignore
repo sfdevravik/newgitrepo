@@ -15,3 +15,8 @@ Thumbs.db
 
 # VS Code
 .vscode/settings.json
+
+# Sensitive credentials - never commit
+server.key
+*.key
+jwt_key.key
